@@ -1,0 +1,15 @@
+{
+  "audience": "vendor",
+  "policy": {
+    "vendor": [
+      "item",
+      "qty"
+    ]
+  },
+  "rows": [
+    {
+      "item": "milk",
+      "customer": "mock"
+    }
+  ]
+}
